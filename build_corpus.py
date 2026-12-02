@@ -22,7 +22,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SHEET_ID = "1gGco3XDYv_wElCWL-UnRG24AuL4a-N_cB_sP8AnYZHQ"
+SHEET_ID = "1jGm-oCEgT30JbXZkNXDEVQcAjIWZqNq_BsvQT0dfvcY"
 SNAPSHOT = ROOT / "data" / "taglish_compound_corpus_sheet.csv"
 SENTENCES = ROOT / "data" / "processed_sentences_sheet.csv"
 VALIDATOR = ROOT / "data" / "validator_view_sheet.csv"
@@ -146,7 +146,7 @@ def main() -> int:
     (ROOT / "taglish_corpus.txt").write_text("\n".join(entries) + "\n", encoding="utf-8")
 
     # Token list for spell checkers: the Taglish word itself (first word of a
-    # multiword entry such as "nag-dark mode").
+    # multiword entry such as "nag-log in").
     tokens = sorted({e.split(" ")[0].rstrip(".") for e in entries}, key=str.lower)
     (ROOT / "taglish_tokens.txt").write_text("\n".join(tokens) + "\n", encoding="utf-8")
 
